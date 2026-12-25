@@ -10,6 +10,7 @@ from datetime import datetime
 
 import streamlit as st
 
+from src.components.assetfeed_view import render_assetfeed_section
 from src.i18n import t
 from src.sentiment import SIGNAL_EMOJI
 from src.watchlist import WatchlistManager
@@ -117,3 +118,5 @@ def render_watchlist_tab(base_dir: str) -> None:
             wm.remove(q.ticker)
             _cached_quotes.clear()
             st.rerun()
+
+    render_assetfeed_section(tickers, quotes)

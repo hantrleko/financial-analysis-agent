@@ -262,6 +262,86 @@ I18N = {
     "watchlist_col_rsi": {"en": "RSI", "zh": "RSI"},
     "watchlist_col_signal": {"en": "Tech Signal", "zh": "技术信号"},
     "watchlist_loading": {"en": "Fetching watchlist quotes...", "zh": "正在获取自选报价..."},
+    "assetfeed_title": {
+        "en": "Posts about your tickers (AssetFeed)",
+        "zh": "自选标的讨论数据（AssetFeed）",
+    },
+    "assetfeed_caption": {
+        "en": "Daily post mentions and a sentiment index (0 = very bearish, 100 = very bullish). Data arrives with a delay, so each row shows its own day. Not a trading signal.",
+        "zh": "每日帖子提及量与情绪指数（0 = 极度看空，100 = 极度看多）。数据有延迟，每行标注对应日期。不构成交易信号。",
+    },
+    "assetfeed_load": {
+        "en": "Load post data",
+        "zh": "加载讨论数据",
+    },
+    "assetfeed_col_day": {
+        "en": "Day (UTC)",
+        "zh": "日期 (UTC)",
+    },
+    "assetfeed_col_mentions": {
+        "en": "Mentions",
+        "zh": "提及量",
+    },
+    "assetfeed_col_history": {
+        "en": "Mentions, last days",
+        "zh": "近几日提及量",
+    },
+    "assetfeed_col_sentiment": {
+        "en": "Sentiment (0-100)",
+        "zh": "情绪指数 (0-100)",
+    },
+    "assetfeed_col_average": {
+        "en": "Sentiment average",
+        "zh": "情绪均值",
+    },
+    "assetfeed_too_few": {
+        "en": "too few posts",
+        "zh": "帖子过少",
+    },
+    "assetfeed_average": {
+        "en": "{value} ({count} of {total} days)",
+        "zh": "{value}（{total} 天中的 {count} 天）",
+    },
+    "assetfeed_unsupported": {
+        "en": "Not covered here: {tickers}. This section reads US stock and ETF tickers and coins written like BTC-USD.",
+        "zh": "暂不支持：{tickers}。本栏目支持美股、ETF 代码以及 BTC-USD 格式的币种。",
+    },
+    "assetfeed_no_data": {
+        "en": "No post data for: {tickers}.",
+        "zh": "以下标的没有讨论数据：{tickers}。",
+    },
+    "assetfeed_skipped": {
+        "en": "Not loaded: {tickers}. This section loads the first {limit} symbols.",
+        "zh": "未加载：{tickers}。本栏目只加载前 {limit} 个标的。",
+    },
+    "assetfeed_error_auth": {
+        "en": "AssetFeed did not accept the key. Check ASSETFEED_API_KEY.",
+        "zh": "AssetFeed 未接受该密钥，请检查 ASSETFEED_API_KEY。",
+    },
+    "assetfeed_error_limit": {
+        "en": "This AssetFeed key has no requests left for now.",
+        "zh": "该 AssetFeed 密钥的请求次数暂时用完。",
+    },
+    "assetfeed_error_busy": {
+        "en": "Too many AssetFeed requests at once. Wait a minute and try again.",
+        "zh": "AssetFeed 请求过于频繁，请一分钟后再试。",
+    },
+    "assetfeed_error_plan": {
+        "en": "This key cannot load that many days. Set ASSETFEED_DAYS to 7.",
+        "zh": "该密钥无法加载这么多天的数据，请将 ASSETFEED_DAYS 设为 7。",
+    },
+    "assetfeed_error_bad_days": {
+        "en": "ASSETFEED_DAYS must be one of 3, 7, 14, 30, 90, 180 or 365.",
+        "zh": "ASSETFEED_DAYS 只能是 3、7、14、30、90、180 或 365。",
+    },
+    "assetfeed_error_account": {
+        "en": "AssetFeed did not allow this account to load data.",
+        "zh": "AssetFeed 不允许该账户加载数据。",
+    },
+    "assetfeed_error_unavailable": {
+        "en": "Could not load AssetFeed data. Try again later.",
+        "zh": "无法加载 AssetFeed 数据，请稍后再试。",
+    },
     # News display enhancements
     "news_group_by": {"en": "Group by", "zh": "分组方式"},
     "group_none": {"en": "No Grouping", "zh": "不分组"},

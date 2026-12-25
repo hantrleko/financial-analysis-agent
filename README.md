@@ -39,6 +39,7 @@ An AI-powered automated financial analysis system with multi-source news aggrega
 ### ⭐ Watchlist (new in v2.5)
 - Track custom tickers with locally-persisted JSON storage
 - Live quotes, daily change, RSI, and technical signal per symbol
+- Optional: with `ASSETFEED_API_KEY` set, daily post mentions and a 0-100 sentiment index from [AssetFeed](https://assetfeed.com/market-data/api?utm_source=github&utm_medium=pr&utm_campaign=integrations&utm_content=financial-analysis-agent) next to the technical signal, for US stock and ETF tickers and coins such as BTC-USD
 
 ### 📊 Interactive Charts
 - Asset price trends with normalized % change comparison
@@ -142,6 +143,8 @@ python main.py
 | `GEMINI_API_KEY` | Yes* | Google Gemini API key |
 | `ZHIPU_API_KEY` | Yes* | ZhiPu GLM-4 API key |
 | `ELEVENLABS_API_KEY` | No | ElevenLabs TTS API key |
+| `ASSETFEED_API_KEY` | No | Post mentions and sentiment in the Watchlist tab |
+| `ASSETFEED_DAYS` | No | Days of history for that block: 3, 7, 14, 30, 90, 180 or 365 (default 7) |
 | `GEMINI_PROXY` | No | HTTP proxy for Gemini API calls |
 | `GEMINI_MODEL` | No | Override default Gemini model (e.g. `gemini-2.0-flash`) |
 | `ACCESS_PASSWORD` | No | Password protection for Web UI |
